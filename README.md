@@ -15,7 +15,7 @@
 > **Le Lanceur est en bêta.** Ce n'est pas encore la version définitive : pour l'instant, il s'agit surtout de corriger et d'améliorer ce qui existe déjà, plus que d'ajouter des nouveautés. Des correctifs, des mises à jour et de nouvelles fonctions arriveront au fil des versions, et elles s'installeront automatiquement depuis l'application.
 
 <p align="center">
-  <img src="captures/accueil-v022.jpg" alt="Accueil du Lanceur : dernier jeu joué, raccourcis, jeux récents et consoles" width="100%">
+  <img src="captures/accueil-v0222.jpg" alt="Accueil du Lanceur : dernier jeu joué, raccourcis, jeux récents et consoles" width="100%">
 </p>
 
 Au premier lancement, le Lanceur parcourt ton PC : il trouve tes émulateurs et tes jeux, puis va chercher leurs jaquettes. L'accueil te propose ensuite de reprendre ton dernier jeu, avec ton temps de jeu et ta dernière session. En dessous, tu retrouves tes autres jeux récents et une carte par console, avec son nombre de jeux et l'émulateur utilisé.
@@ -31,7 +31,6 @@ Au premier lancement, le Lanceur parcourt ton PC : il trouve tes émulateurs et 
 - **Une roulette pour choisir** : une roue tire un jeu de ta bibliothèque, ou remplit des paniers de jeux à acheter selon ton budget
 - **Un calendrier des sorties** : les jeux sortis et à venir, mois par mois
 - **Tes succès et ta musique** : tes succès réunis au même endroit, et ta musique pilotée sans quitter le Lanceur
-- **Des jeux libres prêts à jouer** : des dizaines de jeux gratuits et légaux (homebrew et jeux de fans) pour les consoles Nintendo, avec leur fiche et leur licence
 
 ## Chaque console a son univers
 
@@ -128,7 +127,7 @@ Les jeux sortis et à venir, mois par mois, avec ceux de ta bibliothèque et de 
 ## La Roulette
 
 <p align="center">
-  <img src="captures/roulette.jpg" alt="Roulette : À quoi on joue ? et Cagnotte" width="100%">
+  <img src="captures/roulette-v0222.jpg" alt="Roulette : À quoi on joue ? et Cagnotte" width="100%">
 </p>
 
 - **À quoi on joue ?** : une roue tire un jeu de ta bibliothèque selon tes goûts (notes Backloggd, temps de jeu, jeux proches de ceux que tu as aimés), avec des filtres de plateforme, de genre et de saison
