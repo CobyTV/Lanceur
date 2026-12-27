@@ -15,10 +15,10 @@
 > **Le Lanceur est en bêta.** Ce n'est pas encore la version définitive : pour l'instant, il s'agit surtout de corriger et d'améliorer ce qui existe déjà, plus que d'ajouter des nouveautés. Des correctifs, des mises à jour et de nouvelles fonctions arriveront au fil des versions, et elles s'installeront automatiquement depuis l'application.
 
 <p align="center">
-  <img src="captures/accueil-v019.jpg" alt="Accueil du Lanceur : jeux récents et consoles" width="100%">
+  <img src="captures/accueil-v022.jpg" alt="Accueil du Lanceur : dernier jeu joué, raccourcis, jeux récents et consoles" width="100%">
 </p>
 
-Au premier lancement, le Lanceur parcourt ton PC : il trouve tes émulateurs et tes jeux, puis va chercher leurs jaquettes. L'accueil montre ensuite les jeux auxquels tu as joué récemment et une carte par console, avec son nombre de jeux et l'émulateur utilisé.
+Au premier lancement, le Lanceur parcourt ton PC : il trouve tes émulateurs et tes jeux, puis va chercher leurs jaquettes. L'accueil te propose ensuite de reprendre ton dernier jeu, avec ton temps de jeu et ta dernière session. En dessous, tu retrouves tes autres jeux récents et une carte par console, avec son nombre de jeux et l'émulateur utilisé.
 
 ## Ce que fait le Lanceur
 
@@ -27,7 +27,9 @@ Au premier lancement, le Lanceur parcourt ton PC : il trouve tes émulateurs et 
     - Tous tes jeux PC : Steam, Epic, GOG, Ubisoft Connect, EA, Battle.net, Xbox et Rockstar
 - **Téléchargements et mises à jour de tes jeux PC** : lancés et suivis depuis le Lanceur, jusqu'à ce que le jeu soit prêt
 - **Chaque console a son univers** : son carrousel, ses couleurs, ses sons, et un menu inspiré de la console quand la vraie en avait un
-- **Une boutique qui compare les prix** : le prix le plus bas de chaque jeu, entre plusieurs boutiques officielles et revendeurs de clés
+- **Une boutique qui compare les prix** : le prix le plus bas de chaque jeu, entre plusieurs boutiques officielles et revendeurs de clés, avec tes listes de souhaits, tes paniers, les jeux gratuits et les bundles
+- **Une roulette pour choisir** : une roue tire un jeu de ta bibliothèque, ou remplit des paniers de jeux à acheter selon ton budget
+- **Un calendrier des sorties** : les jeux sortis et à venir, mois par mois
 - **Tes succès et ta musique** : tes succès réunis au même endroit, et ta musique pilotée sans quitter le Lanceur
 - **Des jeux libres prêts à jouer** : des dizaines de jeux gratuits et légaux (homebrew et jeux de fans) pour les consoles Nintendo, avec leur fiche et leur licence
 
@@ -71,6 +73,8 @@ Les jaquettes te donnent l'essentiel d'un coup d'œil :
 
 Fais un clic droit sur un jeu, ou maintiens Start à la manette, pour l'ajouter à "À faire", à tes favoris ou à ta liste de souhaits, ou pour ouvrir ses options : changer sa jaquette, choisir son émulateur…
 
+Tu peux aussi utiliser tes propres images : dépose-les dans le dossier Images\Jaquettes, nommées comme le jeu, et le Lanceur les applique tout seul.
+
 ## Téléchargements
 
 > [!WARNING]
@@ -90,7 +94,7 @@ Avec Steam, le Lanceur va plus loin si tu actives son pilotage :
 
 ## La Boutique
 
-Les nouveautés, les promos, les meilleures ventes, les événements Steam du moment et ta liste de souhaits. Ta liste réunit celle de **Steam** et celle de **Backloggd** (jeux PC uniquement). Les jeux que tu as déjà sont signalés.
+Les nouveautés, les promos, les meilleures ventes, les événements du moment (comme les soldes d'hiver) et ta liste de souhaits. Ta liste réunit celle de **Steam** et celle de **Backloggd** (jeux PC uniquement). Les jeux que tu as déjà sont signalés.
 
 <p align="center">
   <img src="captures/boutique.jpg" alt="Accueil de la Boutique" width="49%">
@@ -106,6 +110,29 @@ Sur la page d'un jeu, le Lanceur compare les prix de :
 Chez les revendeurs, le comparatif ne retient que des clés de jeu, jamais des ventes de comptes. Le moins cher est mis en avant, avec son pourcentage de réduction. Chaque prix est un bouton qui ouvre directement l'offre. Les clés en rupture de stock sont grisées. Quand il y a plusieurs éditions, le Lanceur les compare aussi.
 
 Dans les réglages, tu choisis la boutique dont le prix s'affiche en priorité. Sur la page du jeu, tu peux aussi masquer les revendeurs de clés.
+
+La Boutique réunit aussi :
+
+- **Jeux gratuits** : le jeu offert par l'Epic Games Store et le prochain, avec un compte à rebours, et les jeux temporairement gratuits sur les autres boutiques PC
+- **Bundles** : ceux de Steam et de Humble Bundle, où les jeux que tu as déjà et ceux de ta liste de souhaits sont signalés
+- **Mes wishlists** : chaque jeu est "Prioritaire", "Intérêt" ou "De côté", et se range par genre ou dans tes propres catégories
+- **Mes paniers** : tes sélections de jeux, avec le total de chacune
+- **Possédés** : un menu pour masquer les jeux que tu as déjà, par launcher, y compris ceux du Game Pass ou de ta Famille Steam
+
+Les contenus pour adultes sont masqués de base. Une case dans les réglages permet de les afficher.
+
+### Calendrier des sorties
+
+Les jeux sortis et à venir, mois par mois, avec ceux de ta bibliothèque et de ta liste de souhaits signalés. Clique sur une date pour voir tous les jeux sortis ce jour-là.
+
+## La Roulette
+
+<p align="center">
+  <img src="captures/roulette.jpg" alt="Roulette : À quoi on joue ? et Cagnotte" width="100%">
+</p>
+
+- **À quoi on joue ?** : une roue tire un jeu de ta bibliothèque selon tes goûts (notes Backloggd, temps de jeu, jeux proches de ceux que tu as aimés), avec des filtres de plateforme, de genre et de saison
+- **Cagnotte** : tu donnes un montant, et le Lanceur compose trois paniers de jeux à acheter qui le remplissent au mieux, avec le meilleur prix de chaque jeu et l'endroit où activer la clé
 
 ## Succès et musique
 
@@ -130,6 +157,12 @@ Tu peux filtrer les jeux en cours, terminés ou pas commencés.
 - Les bandes originales de tes jeux
 - Des ambiances, du lo-fi aux musiques de combat
 - Des suggestions selon tes goûts
+
+## Confort et retours
+
+- **Ressources ménagées** : quand un jeu tourne ou que le Lanceur n'a plus la main, ses animations et ses bandes-annonces se mettent en pause
+- **Accessibilité** : une barre peut rappeler les touches utiles en bas de chaque écran, à activer dans Réglages > Affichage. La liste complète des commandes s'ouvre avec F1
+- **Feedback** : un bouton dans les réglages permet d'envoyer un bug ou une idée, avec des captures d'écran
 
 ## Prochainement
 
